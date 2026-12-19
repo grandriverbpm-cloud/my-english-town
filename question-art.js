@@ -2,3 +2,6 @@ const questionArt={"1:0":["photos-00.webp",0,0,4,4],"1:1":["photos-00.webp",2,0,
 
 // V3.1: ten photo contact sheets, 5 columns × 4 rows, reading order.
 for(let i=0;i<200;i++){const j=i%20;questionArt['life-'+(600+i)]=['life-photo-'+String(1+Math.floor(i/20)).padStart(2,'0')+'.webp',j%5,Math.floor(j/5),5,4];}
+
+// Each revised scene gets its own contact-sheet tile.
+for(let i=0;i<refreshedQuestions.length;i++){const q=refreshedQuestions[i],j=i%25;questionArt['q'+q.id]=['town-refresh-'+String(1+Math.floor(i/25)).padStart(2,'0')+'.webp',j%5,Math.floor(j/5),5,5];}

@@ -2,6 +2,7 @@
 const $=id=>document.getElementById(id), MODES=['聽句子・選圖片','看情境・選英文','聽一聽・跟著說','中文提示・自己說','居民對話'];
 const defaults={coins:0,built:[0],progress:{},rate:.86,showText:false,latest:{t:0,m:0},total:0,pending:null,houseLevels:null};
 let s={...defaults};try{s={...s,...JSON.parse(localStorage.getItem('myEnglishTownV1')||'{}')}}catch(e){}
+if(s.contentVersion!=='3.5'){if(s.pending&&refreshedQuestions.some(r=>r.id===s.pending.id))s.pending=null;s.contentVersion='3.5';}
 function save(){try{localStorage.setItem('myEnglishTownV1',JSON.stringify(s))}catch(e){}}
 const key=(t,m)=>t+':'+m,completed=(t,m)=>Math.min(20,s.progress[key(t,m)]||0),finished=t=>Array.from({length:5},(_,m)=>completed(t,m)===20).filter(Boolean).length;
 const BUILD_COST=60, UPGRADE_COST=[0,30,50,80,120], houseNames=['','簡易木屋','舒適小屋','漂亮磚屋','雙層大屋','夢想建築'];
