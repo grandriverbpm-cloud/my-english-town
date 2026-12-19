@@ -1,4 +1,4 @@
-const C='my-english-town-v1-20261219',FILES=['./','./index.html','./data.js','./game.js','./art.js','./town-1.webp','./town-2.webp','./manifest.webmanifest','./icon.svg'];
+const C='my-english-town-v2-20261219',FILES=['./','./index.html','./data.js','./game.js','./art.js','./question-art.js','./town-1.webp','./town-2.webp','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('my-english-town-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return;e.respondWith((async()=>{const c=await caches.open(C);try{const r=await fetch(e.request);if(r.ok)await c.put(e.request,r.clone());return r}catch(err){return await c.match(e.request,{ignoreSearch:true})||(e.request.mode==='navigate'?await c.match('./index.html'):Response.error())}})())});
