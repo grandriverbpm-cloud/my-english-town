@@ -5,3 +5,6 @@ for(let i=0;i<200;i++){const j=i%20;questionArt['life-'+(600+i)]=['life-photo-'+
 
 // Each revised scene gets its own contact-sheet tile.
 for(let i=0;i<refreshedQuestions.length;i++){const q=refreshedQuestions[i],j=i%25;questionArt['q'+q.id]=['town-refresh-'+String(1+Math.floor(i/25)).padStart(2,'0')+'.webp',j%5,Math.floor(j/5),5,5];}
+
+// V3.7: individually verified tiles from existing photo sheets, no new image downloads required.
+for(const lesson of lessons)for(const q of lesson.questions)if(q.expanded)questionArt['q'+q.id]=q.art;

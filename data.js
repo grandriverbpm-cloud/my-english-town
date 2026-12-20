@@ -110,3 +110,470 @@ lifeCatalog.forEach((l,i)=>{const t=lifeStart+i;lessons.push({name:l.name,icon:l
 // V3.5: fifteen new visual situations in each of the 27 earlier themes.
 const refreshedQuestions=[{"t":1,"id":25,"en":"I'm pouring milk into a glass.","zh":"我正在把牛奶倒進杯子。","npc":"What are you doing with the milk?"},{"t":1,"id":26,"en":"The toast is ready.","zh":"吐司烤好了。","npc":"Is the toast ready?"},{"t":1,"id":27,"en":"Can I have some jam?","zh":"可以給我一些果醬嗎？","npc":"What would you like on your toast?"},{"t":1,"id":28,"en":"Let's peel this banana.","zh":"我們把這根香蕉剝皮吧。","npc":"What shall we do with the banana?"},{"t":1,"id":29,"en":"My cereal is crunchy.","zh":"我的麥片脆脆的。","npc":"How does the cereal taste?"},{"t":1,"id":30,"en":"I'm spreading butter on bread.","zh":"我正在麵包上抹奶油。","npc":"What are you spreading on the bread?"},{"t":1,"id":31,"en":"Please pass me the honey.","zh":"請把蜂蜜遞給我。","npc":"What would you like me to pass?"},{"t":1,"id":32,"en":"These pancakes look delicious.","zh":"這些鬆餅看起來很好吃。","npc":"How do the pancakes look?"},{"t":1,"id":33,"en":"I spilled my juice.","zh":"我把果汁打翻了。","npc":"What happened to your juice?"},{"t":1,"id":34,"en":"I'm cleaning the breakfast table.","zh":"我正在清理早餐餐桌。","npc":"What are you doing after breakfast?"},{"t":1,"id":35,"en":"This egg is still hot.","zh":"這顆蛋還很燙。","npc":"Is the egg cool enough to eat?"},{"t":1,"id":36,"en":"I'll drink some water first.","zh":"我先喝一些水。","npc":"What will you drink first?"},{"t":1,"id":37,"en":"Can I have another piece of toast?","zh":"可以再給我一片吐司嗎？","npc":"Would you like more toast?"},{"t":1,"id":38,"en":"I made a breakfast sandwich.","zh":"我做了一個早餐三明治。","npc":"What did you make for breakfast?"},{"t":1,"id":39,"en":"Please put your plate away.","zh":"請把你的盤子收好。","npc":"What should you do with your plate?"},{"t":2,"id":45,"en":"I'm brushing my teeth.","zh":"我正在刷牙。","npc":"What are you doing with your toothbrush?"},{"t":2,"id":46,"en":"Wash your hands with soap.","zh":"用肥皂洗手。","npc":"How should we clean our hands?"},{"t":2,"id":47,"en":"Dry your hands with a towel.","zh":"用毛巾把手擦乾。","npc":"How should we dry our hands?"},{"t":2,"id":48,"en":"I'm combing my hair.","zh":"我正在梳頭髮。","npc":"What are you doing with your comb?"},{"t":2,"id":49,"en":"Rinse the shampoo out.","zh":"把洗髮精沖乾淨。","npc":"What should you do after washing your hair?"},{"t":2,"id":50,"en":"Turn off the tap.","zh":"把水龍頭關掉。","npc":"What should you do when you finish washing?"},{"t":2,"id":51,"en":"I need to use the toilet.","zh":"我要上廁所。","npc":"Where do you need to go?"},{"t":2,"id":52,"en":"Please flush the toilet.","zh":"請沖馬桶。","npc":"What should you do after using the toilet?"},{"t":2,"id":53,"en":"The mirror is foggy.","zh":"鏡子起霧了。","npc":"What happened to the mirror?"},{"t":2,"id":54,"en":"Put toothpaste on the toothbrush.","zh":"把牙膏擠到牙刷上。","npc":"What goes on the toothbrush?"},{"t":2,"id":55,"en":"Spit the toothpaste into the sink.","zh":"把牙膏泡沫吐到洗手台裡。","npc":"Where should you spit the toothpaste?"},{"t":2,"id":56,"en":"I'm washing my face.","zh":"我正在洗臉。","npc":"What are you doing at the sink?"},{"t":2,"id":57,"en":"The towel is wet.","zh":"毛巾濕了。","npc":"Is the towel dry?"},{"t":2,"id":58,"en":"Hang the towel on the hook.","zh":"把毛巾掛在掛鉤上。","npc":"Where should you hang the towel?"},{"t":2,"id":59,"en":"The bathtub is full of bubbles.","zh":"浴缸裡有好多泡泡。","npc":"What is in the bathtub?"},{"t":3,"id":65,"en":"These shoes are too small.","zh":"這雙鞋太小了。","npc":"How do the shoes fit?"},{"t":3,"id":66,"en":"I like the blue jacket better.","zh":"我比較喜歡藍色外套。","npc":"Which jacket do you prefer?"},{"t":3,"id":67,"en":"Can I try on this dress?","zh":"我可以試穿這件洋裝嗎？","npc":"What would you like to try on?"},{"t":3,"id":68,"en":"Where is the fitting room?","zh":"試衣間在哪裡？","npc":"Where can we try the clothes on?"},{"t":3,"id":69,"en":"This sweater feels soft.","zh":"這件毛衣摸起來很柔軟。","npc":"How does the sweater feel?"},{"t":3,"id":70,"en":"I'd like a red cap.","zh":"我想要一頂紅色帽子。","npc":"What color cap would you like?"},{"t":3,"id":71,"en":"These boots keep my feet warm.","zh":"這雙靴子讓我的腳很暖和。","npc":"Why do you like the boots?"},{"t":3,"id":72,"en":"I need a raincoat for rainy days.","zh":"下雨天我需要雨衣。","npc":"What do you need for wet weather?"},{"t":3,"id":73,"en":"This scarf is colorful.","zh":"這條圍巾色彩繽紛。","npc":"What do you notice about the scarf?"},{"t":3,"id":74,"en":"Can you find matching gloves?","zh":"你可以找到成對的手套嗎？","npc":"What should we find for winter?"},{"t":3,"id":75,"en":"How much is this T-shirt?","zh":"這件T恤多少錢？","npc":"What price would you like to know?"},{"t":3,"id":76,"en":"Please fold the trousers.","zh":"請把長褲摺好。","npc":"What should we do with the trousers?"},{"t":3,"id":77,"en":"I'll wear these sandals today.","zh":"我今天要穿這雙涼鞋。","npc":"Which shoes will you wear today?"},{"t":3,"id":78,"en":"The skirt has little flowers.","zh":"裙子上有小花。","npc":"What pattern is on the skirt?"},{"t":3,"id":79,"en":"Let's pay at the counter.","zh":"我們去櫃檯結帳吧。","npc":"Where should we pay?"},{"t":6,"id":125,"en":"Let's build a tall tower.","zh":"我們來蓋一座高塔吧。","npc":"What should we build with blocks?"},{"t":6,"id":126,"en":"The wheels are spinning.","zh":"輪子正在轉動。","npc":"What are the wheels doing?"},{"t":6,"id":127,"en":"I'm putting the puzzle together.","zh":"我正在拼拼圖。","npc":"What are you doing with the pieces?"},{"t":6,"id":128,"en":"Can you wind up the toy?","zh":"你可以幫玩具上發條嗎？","npc":"How can we make the toy move?"},{"t":6,"id":129,"en":"My teddy bear needs a hug.","zh":"我的泰迪熊需要一個擁抱。","npc":"What does your teddy bear need?"},{"t":6,"id":130,"en":"Let's fly the kite outside.","zh":"我們去外面放風箏吧。","npc":"Where can we fly the kite?"},{"t":6,"id":131,"en":"This toy makes music.","zh":"這個玩具會發出音樂。","npc":"What sound does the toy make?"},{"t":6,"id":132,"en":"I want to blow some bubbles.","zh":"我想吹泡泡。","npc":"What would you like to blow?"},{"t":6,"id":133,"en":"The doll is wearing a pink dress.","zh":"娃娃穿著粉紅色洋裝。","npc":"What is the doll wearing?"},{"t":6,"id":134,"en":"Let's roll the dice.","zh":"我們擲骰子吧。","npc":"What should we roll?"},{"t":6,"id":135,"en":"I lost one of the puzzle pieces.","zh":"我弄丟了一片拼圖。","npc":"What is missing from your puzzle?"},{"t":6,"id":136,"en":"Can I borrow your toy train?","zh":"我可以借你的玩具火車嗎？","npc":"What toy would you like to borrow?"},{"t":6,"id":137,"en":"I'm making a paper airplane.","zh":"我正在摺紙飛機。","npc":"What are you making with paper?"},{"t":6,"id":138,"en":"This stuffed penguin is cuddly.","zh":"這隻絨毛企鵝抱起來很舒服。","npc":"How does the stuffed penguin feel?"},{"t":6,"id":139,"en":"Put the toys back in the box.","zh":"把玩具放回箱子。","npc":"Where should the toys go?"},{"t":7,"id":145,"en":"This watermelon is huge.","zh":"這顆西瓜好大。","npc":"How big is the watermelon?"},{"t":7,"id":146,"en":"I'm smelling a ripe mango.","zh":"我正在聞一顆熟芒果。","npc":"What fruit are you smelling?"},{"t":7,"id":147,"en":"The strawberries are sweet.","zh":"草莓很甜。","npc":"How do the strawberries taste?"},{"t":7,"id":148,"en":"Let's wash the blueberries.","zh":"我們把藍莓洗一洗吧。","npc":"What should we wash?"},{"t":7,"id":149,"en":"Can you slice the pineapple?","zh":"你可以切鳳梨嗎？","npc":"What fruit needs slicing?"},{"t":7,"id":150,"en":"The lemon tastes sour.","zh":"檸檬吃起來酸酸的。","npc":"How does the lemon taste?"},{"t":7,"id":151,"en":"I'm putting cherries in a bowl.","zh":"我正在把櫻桃放進碗裡。","npc":"Where are you putting the cherries?"},{"t":7,"id":152,"en":"This kiwi is green inside.","zh":"這顆奇異果裡面是綠色的。","npc":"What color is the inside of the kiwi?"},{"t":7,"id":153,"en":"I'd like a bunch of bananas.","zh":"我想要一串香蕉。","npc":"What fruit would you like a bunch of?"},{"t":7,"id":154,"en":"Let's weigh these dragon fruits.","zh":"我們來秤火龍果吧。","npc":"What should we weigh?"},{"t":7,"id":155,"en":"The coconut has a hard shell.","zh":"椰子的外殼很硬。","npc":"What is the outside of the coconut like?"},{"t":7,"id":156,"en":"I'll choose the biggest papaya.","zh":"我要挑最大的木瓜。","npc":"Which papaya will you choose?"},{"t":7,"id":157,"en":"The fruit basket is full.","zh":"水果籃裝滿了。","npc":"Is the fruit basket empty?"},{"t":7,"id":158,"en":"I'm squeezing an orange.","zh":"我正在榨柳橙汁。","npc":"What are you doing with the orange?"},{"t":7,"id":159,"en":"Can I taste a piece of melon?","zh":"我可以試吃一塊哈密瓜嗎？","npc":"What would you like to taste?"},{"t":8,"id":165,"en":"Push the shopping cart.","zh":"推購物車。","npc":"What should we push around the store?"},{"t":8,"id":166,"en":"Let's check the shopping list.","zh":"我們看看購物清單吧。","npc":"What should we check before shopping?"},{"t":8,"id":167,"en":"The shelf is empty.","zh":"貨架空了。","npc":"What do you notice about the shelf?"},{"t":8,"id":168,"en":"I found the yogurt.","zh":"我找到優格了。","npc":"What did you find in the fridge?"},{"t":8,"id":169,"en":"Put the apples in the basket.","zh":"把蘋果放進購物籃。","npc":"Where should the apples go?"},{"t":8,"id":170,"en":"This bag of rice is heavy.","zh":"這袋米很重。","npc":"How does the bag of rice feel?"},{"t":8,"id":171,"en":"Can we buy some carrots?","zh":"我們可以買一些胡蘿蔔嗎？","npc":"What vegetables would you like?"},{"t":8,"id":172,"en":"The milk is in the refrigerator.","zh":"牛奶在冰箱裡。","npc":"Where is the milk?"},{"t":8,"id":173,"en":"I'm choosing a box of cereal.","zh":"我正在挑一盒麥片。","npc":"What are you choosing?"},{"t":8,"id":174,"en":"Let's compare the prices.","zh":"我們來比價吧。","npc":"What should we compare before buying?"},{"t":8,"id":175,"en":"We need a carton of eggs.","zh":"我們需要一盒雞蛋。","npc":"What do we need for breakfast?"},{"t":8,"id":176,"en":"Please wait in line.","zh":"請排隊等候。","npc":"What should we do at the checkout?"},{"t":8,"id":177,"en":"Scan the barcode, please.","zh":"請掃描條碼。","npc":"What should the cashier scan?"},{"t":8,"id":178,"en":"I'll carry the groceries.","zh":"我來提買好的東西。","npc":"Who will carry the groceries?"},{"t":8,"id":179,"en":"Don't forget the reusable bag.","zh":"別忘了環保購物袋。","npc":"What should we bring for shopping?"},{"t":9,"id":185,"en":"Could we see the menu?","zh":"可以給我們看菜單嗎？","npc":"What do you need before ordering?"},{"t":9,"id":186,"en":"I'd like a table for three.","zh":"我想要一張三人桌。","npc":"How many people need a table?"},{"t":9,"id":187,"en":"This soup smells wonderful.","zh":"這碗湯聞起來很香。","npc":"How does the soup smell?"},{"t":9,"id":188,"en":"My noodles are too spicy.","zh":"我的麵太辣了。","npc":"How do your noodles taste?"},{"t":9,"id":189,"en":"Can I have some more water?","zh":"可以再給我一些水嗎？","npc":"What would you like to drink more of?"},{"t":9,"id":190,"en":"Please bring me a napkin.","zh":"請拿一張餐巾紙給我。","npc":"What would you like to wipe your mouth?"},{"t":9,"id":191,"en":"Let's share the pizza.","zh":"我們一起分享披薩吧。","npc":"What can we share at the table?"},{"t":9,"id":192,"en":"I'm using chopsticks.","zh":"我正在用筷子。","npc":"What are you eating with?"},{"t":9,"id":193,"en":"The waiter is bringing our food.","zh":"服務生正在送餐。","npc":"Who is bringing our food?"},{"t":9,"id":194,"en":"Please put the sauce on the side.","zh":"請把醬料另外放。","npc":"Where would you like the sauce?"},{"t":9,"id":195,"en":"Can I have the children's meal?","zh":"可以給我一份兒童餐嗎？","npc":"Which meal would you like?"},{"t":9,"id":196,"en":"The fries are crispy.","zh":"薯條很酥脆。","npc":"How do the fries taste?"},{"t":9,"id":197,"en":"I'm cutting my food.","zh":"我正在切食物。","npc":"What are you doing with your food?"},{"t":9,"id":198,"en":"Could we have the bill, please?","zh":"可以幫我們結帳嗎？","npc":"What would you ask for after eating?"},{"t":9,"id":199,"en":"Let's take the leftovers home.","zh":"我們把剩下的餐點帶回家吧。","npc":"What should we do with the leftover food?"},{"t":10,"id":205,"en":"I can smell fresh coffee.","zh":"我聞到新鮮咖啡的味道。","npc":"What can you smell in the cafe?"},{"t":10,"id":206,"en":"Could I have a glass of milk?","zh":"可以給我一杯牛奶嗎？","npc":"What drink would you like?"},{"t":10,"id":207,"en":"This cocoa is warm.","zh":"這杯可可溫溫的。","npc":"How does the cocoa feel?"},{"t":10,"id":208,"en":"I'd like a blueberry muffin.","zh":"我想要一個藍莓瑪芬。","npc":"What kind of muffin would you like?"},{"t":10,"id":209,"en":"Let's sit at the round table.","zh":"我們坐在圓桌旁吧。","npc":"Where should we sit?"},{"t":10,"id":210,"en":"I'm stirring the hot chocolate.","zh":"我正在攪拌熱巧克力。","npc":"What are you stirring?"},{"t":10,"id":211,"en":"The barista is making a latte.","zh":"咖啡師正在做拿鐵。","npc":"What is the barista making?"},{"t":10,"id":212,"en":"Can you put a lid on my cup?","zh":"你可以幫我的杯子蓋上蓋子嗎？","npc":"What does your takeaway cup need?"},{"t":10,"id":213,"en":"I want a piece of banana bread.","zh":"我想要一片香蕉麵包。","npc":"What snack would you like?"},{"t":10,"id":214,"en":"Please bring two small spoons.","zh":"請拿兩支小湯匙。","npc":"What utensils would you like?"},{"t":10,"id":215,"en":"The ice cubes are melting.","zh":"冰塊正在融化。","npc":"What is happening to the ice cubes?"},{"t":10,"id":216,"en":"This cookie is shaped like a star.","zh":"這塊餅乾是星星形狀的。","npc":"What shape is the cookie?"},{"t":10,"id":217,"en":"Can we sit outdoors?","zh":"我們可以坐在戶外嗎？","npc":"Where would you like to sit?"},{"t":10,"id":218,"en":"Let's choose something from the display.","zh":"我們從展示櫃選一樣吧。","npc":"Where can we choose a pastry?"},{"t":10,"id":219,"en":"I'll carry the tray carefully.","zh":"我會小心端托盤。","npc":"How will you carry the tray?"},{"t":11,"id":225,"en":"I'm washing the vegetables.","zh":"我正在洗蔬菜。","npc":"What are you doing with the vegetables?"},{"t":11,"id":226,"en":"Please crack an egg into the bowl.","zh":"請把蛋打進碗裡。","npc":"What should go into the bowl?"},{"t":11,"id":227,"en":"Let's mix the batter.","zh":"我們攪拌麵糊吧。","npc":"What should we mix?"},{"t":11,"id":228,"en":"The water is boiling.","zh":"水正在沸騰。","npc":"What is happening in the pot?"},{"t":11,"id":229,"en":"An adult is chopping onions.","zh":"大人正在切洋蔥。","npc":"Who is preparing the onions?"},{"t":11,"id":230,"en":"I'm measuring the flour.","zh":"我正在量麵粉。","npc":"What are you measuring?"},{"t":11,"id":231,"en":"Put the bread in the toaster.","zh":"把麵包放進烤麵包機。","npc":"Where should the bread go?"},{"t":11,"id":232,"en":"Open the fridge, please.","zh":"請打開冰箱。","npc":"What should we open to get cold food?"},{"t":11,"id":233,"en":"Let's set the table for dinner.","zh":"我們來擺晚餐的餐具吧。","npc":"What should we prepare before dinner?"},{"t":11,"id":234,"en":"The rice cooker is finished.","zh":"電子鍋煮好了。","npc":"Is the rice ready?"},{"t":11,"id":235,"en":"I'm peeling a carrot.","zh":"我正在削胡蘿蔔皮。","npc":"What are you peeling?"},{"t":11,"id":236,"en":"Pour the soup into the bowl.","zh":"把湯倒進碗裡。","npc":"Where should the soup go?"},{"t":11,"id":237,"en":"Please put on an apron.","zh":"請穿上圍裙。","npc":"What should you wear while cooking?"},{"t":11,"id":238,"en":"The oven mitt protects your hands.","zh":"隔熱手套可以保護你的手。","npc":"What protects your hands from heat?"},{"t":11,"id":239,"en":"Let's rinse the dishes.","zh":"我們沖洗餐具吧。","npc":"What should we do with the dirty dishes?"},{"t":12,"id":245,"en":"Please speak softly in the library.","zh":"請在圖書館輕聲說話。","npc":"How should we speak in the library?"},{"t":12,"id":246,"en":"I'm turning the page.","zh":"我正在翻頁。","npc":"What are you doing with the book?"},{"t":12,"id":247,"en":"Let's find a book about animals.","zh":"我們找一本動物的書吧。","npc":"What kind of book should we find?"},{"t":12,"id":248,"en":"Can I borrow this book?","zh":"我可以借這本書嗎？","npc":"What would you like to ask the librarian?"},{"t":12,"id":249,"en":"The librarian is scanning my book.","zh":"圖書館員正在掃描我的書。","npc":"What is the librarian doing?"},{"t":12,"id":250,"en":"I need my library card.","zh":"我需要我的圖書證。","npc":"What do you need to borrow a book?"},{"t":12,"id":251,"en":"Let's return these books.","zh":"我們把這些書還回去吧。","npc":"What should we do with the borrowed books?"},{"t":12,"id":252,"en":"This book has beautiful pictures.","zh":"這本書有漂亮的圖片。","npc":"What do you like about the book?"},{"t":12,"id":253,"en":"I'm reading on the little sofa.","zh":"我正在小沙發上看書。","npc":"Where are you reading?"},{"t":12,"id":254,"en":"Put the bookmark between the pages.","zh":"把書籤夾在書頁間。","npc":"Where does the bookmark belong?"},{"t":12,"id":255,"en":"The books are on the top shelf.","zh":"書在最上層的架子上。","npc":"Where are the books?"},{"t":12,"id":256,"en":"Can you read this story to me?","zh":"你可以唸這個故事給我聽嗎？","npc":"What would you like me to read?"},{"t":12,"id":257,"en":"Let's look at the globe.","zh":"我們看看地球儀吧。","npc":"What can help us find countries?"},{"t":12,"id":258,"en":"The book has a torn page.","zh":"這本書有一頁破了。","npc":"What happened to the page?"},{"t":12,"id":259,"en":"I'm choosing a new book to read.","zh":"我正在挑一本新書讀。","npc":"What are you choosing?"},{"t":13,"id":265,"en":"The puppy is wagging its tail.","zh":"小狗正在搖尾巴。","npc":"What is the puppy doing?"},{"t":13,"id":266,"en":"The kitten is sleeping in a basket.","zh":"小貓在籃子裡睡覺。","npc":"Where is the kitten sleeping?"},{"t":13,"id":267,"en":"Let's give the rabbit some hay.","zh":"我們給兔子一些乾草吧。","npc":"What should the rabbit eat?"},{"t":13,"id":268,"en":"The hamster is running on its wheel.","zh":"倉鼠正在跑滾輪。","npc":"What is the hamster doing?"},{"t":13,"id":269,"en":"I'm watching the fish swim.","zh":"我正在看魚游泳。","npc":"What are you watching in the tank?"},{"t":13,"id":270,"en":"Please fill the dog's water bowl.","zh":"請幫狗狗的水碗裝水。","npc":"What needs to be filled?"},{"t":13,"id":271,"en":"The parrot is sitting on a perch.","zh":"鸚鵡站在棲木上。","npc":"Where is the parrot sitting?"},{"t":13,"id":272,"en":"Can I pet this gentle dog?","zh":"我可以摸摸這隻溫和的狗嗎？","npc":"What would you like to ask the owner?"},{"t":13,"id":273,"en":"The turtle is eating a leaf.","zh":"烏龜正在吃葉子。","npc":"What is the turtle eating?"},{"t":13,"id":274,"en":"Let's brush the dog's fur.","zh":"我們幫狗狗梳毛吧。","npc":"What should we do to the dog's fur?"},{"t":13,"id":275,"en":"The cat is playing with yarn.","zh":"貓正在玩毛線。","npc":"What is the cat playing with?"},{"t":13,"id":276,"en":"I need food for my guinea pig.","zh":"我需要天竺鼠的飼料。","npc":"What does your guinea pig need?"},{"t":13,"id":277,"en":"This leash is for my dog.","zh":"這條牽繩是給我的狗用的。","npc":"Who is the leash for?"},{"t":13,"id":278,"en":"The bird is chirping.","zh":"小鳥正在啾啾叫。","npc":"What sound does the bird make?"},{"t":13,"id":279,"en":"Let's clean the rabbit's cage.","zh":"我們清理兔子的籠子吧。","npc":"What should we clean?"},{"t":14,"id":285,"en":"The monkey is climbing a tree.","zh":"猴子正在爬樹。","npc":"What is the monkey doing?"},{"t":14,"id":286,"en":"The penguin is waddling.","zh":"企鵝正搖搖擺擺地走。","npc":"How is the penguin walking?"},{"t":14,"id":287,"en":"The hippo is resting in the water.","zh":"河馬正在水裡休息。","npc":"Where is the hippo resting?"},{"t":14,"id":288,"en":"The bear is looking for food.","zh":"熊正在找食物。","npc":"What is the bear doing?"},{"t":14,"id":289,"en":"The kangaroo has a baby in its pouch.","zh":"袋鼠的育兒袋裡有寶寶。","npc":"Where is the baby kangaroo?"},{"t":14,"id":290,"en":"The tiger has black stripes.","zh":"老虎有黑色條紋。","npc":"What pattern is on the tiger?"},{"t":14,"id":291,"en":"The flamingo stands on one leg.","zh":"紅鶴單腳站立。","npc":"How is the flamingo standing?"},{"t":14,"id":292,"en":"The crocodile is lying in the sun.","zh":"鱷魚正在曬太陽。","npc":"Where is the crocodile resting?"},{"t":14,"id":293,"en":"The peacock has opened its tail.","zh":"孔雀開屏了。","npc":"What has the peacock opened?"},{"t":14,"id":294,"en":"The ostrich has a long neck.","zh":"鴕鳥有長長的脖子。","npc":"What do you notice about the ostrich?"},{"t":14,"id":295,"en":"The koala is hugging a tree.","zh":"無尾熊抱著樹。","npc":"What is the koala holding?"},{"t":14,"id":296,"en":"The owl has big eyes.","zh":"貓頭鷹有大大的眼睛。","npc":"What do you notice about the owl?"},{"t":14,"id":297,"en":"The seal is swimming underwater.","zh":"海豹正在水下游泳。","npc":"Where is the seal swimming?"},{"t":14,"id":298,"en":"The rhinoceros has a horn.","zh":"犀牛有一隻角。","npc":"What is on the rhinoceros's nose?"},{"t":14,"id":299,"en":"Let's look at the zoo map.","zh":"我們看看動物園的地圖吧。","npc":"What should we look at to find the animals?"},{"t":15,"id":305,"en":"The bus is arriving at the stop.","zh":"公車正在進站。","npc":"What is arriving at the stop?"},{"t":15,"id":306,"en":"We're waiting on the platform.","zh":"我們正在月台上等候。","npc":"Where are we waiting?"},{"t":15,"id":307,"en":"Please tap your travel card.","zh":"請感應你的交通卡。","npc":"What should you do at the gate?"},{"t":15,"id":308,"en":"The driver is opening the bus doors.","zh":"司機正在打開公車門。","npc":"What is the driver doing?"},{"t":15,"id":309,"en":"I'm sitting on the train.","zh":"我坐在火車上。","npc":"Where are you sitting?"},{"t":15,"id":310,"en":"Let's give this seat to an older person.","zh":"我們把這個座位讓給長輩吧。","npc":"Who could use this seat?"},{"t":15,"id":311,"en":"The bus is crowded.","zh":"公車很擁擠。","npc":"How crowded is the bus?"},{"t":15,"id":312,"en":"The taxi is waiting at the curb.","zh":"計程車在路邊等候。","npc":"Where is the taxi waiting?"},{"t":15,"id":313,"en":"Which train goes downtown?","zh":"哪一班火車去市中心？","npc":"What route would you like to know?"},{"t":15,"id":314,"en":"We're going across a bridge.","zh":"我們正在過橋。","npc":"What are we crossing?"},{"t":15,"id":315,"en":"The subway is very fast.","zh":"捷運開得很快。","npc":"How fast is the subway?"},{"t":15,"id":316,"en":"Let's buy a train ticket.","zh":"我們買一張火車票吧。","npc":"What do we need before boarding?"},{"t":15,"id":317,"en":"This bus has two floors.","zh":"這台公車有兩層。","npc":"What is special about this bus?"},{"t":15,"id":318,"en":"The tram is running on rails.","zh":"電車在鐵軌上行駛。","npc":"Where does the tram run?"},{"t":15,"id":319,"en":"Please keep your bag on your lap.","zh":"請把包包放在腿上。","npc":"Where should your bag go on a crowded bus?"},{"t":16,"id":325,"en":"I'm putting on my bike helmet.","zh":"我正在戴自行車安全帽。","npc":"What are you putting on?"},{"t":16,"id":326,"en":"Let's check the bicycle tires.","zh":"我們檢查自行車輪胎吧。","npc":"What should we check before riding?"},{"t":16,"id":327,"en":"The front tire is flat.","zh":"前輪沒氣了。","npc":"What's wrong with the front tire?"},{"t":16,"id":328,"en":"Can you pump up the tire?","zh":"你可以幫輪胎打氣嗎？","npc":"What should we do with the flat tire?"},{"t":16,"id":329,"en":"The bike has training wheels.","zh":"這輛自行車有輔助輪。","npc":"What helps a beginner stay balanced?"},{"t":16,"id":330,"en":"I'm ringing the bicycle bell.","zh":"我正在按自行車鈴鐺。","npc":"What are you ringing?"},{"t":16,"id":331,"en":"Please hold the handlebars.","zh":"請握住車把。","npc":"What should you hold while riding?"},{"t":16,"id":332,"en":"Let's ride on the bike path.","zh":"我們在自行車道上騎吧。","npc":"Where should we ride?"},{"t":16,"id":333,"en":"I'm stopping with the brakes.","zh":"我正在用煞車停下。","npc":"How are you stopping?"},{"t":16,"id":334,"en":"The mechanic is fixing the chain.","zh":"修車師傅正在修理鍊條。","npc":"What is the mechanic fixing?"},{"t":16,"id":335,"en":"Can I try this little bike?","zh":"我可以試騎這輛小自行車嗎？","npc":"Which bike would you like to try?"},{"t":16,"id":336,"en":"The bike seat is too high.","zh":"自行車座墊太高了。","npc":"What's wrong with the seat?"},{"t":16,"id":337,"en":"Let's park the bike in the rack.","zh":"我們把自行車停在車架上吧。","npc":"Where should we park the bike?"},{"t":16,"id":338,"en":"The bicycle light is shining.","zh":"自行車燈亮著。","npc":"What is shining on the bicycle?"},{"t":16,"id":339,"en":"Carry a water bottle on your ride.","zh":"騎車時帶上水壺。","npc":"What should you bring to drink?"},{"t":17,"id":345,"en":"I'm kicking the soccer ball.","zh":"我正在踢足球。","npc":"What are you doing with the soccer ball?"},{"t":17,"id":346,"en":"She is shooting a basketball.","zh":"她正在投籃。","npc":"What is she doing with the basketball?"},{"t":17,"id":347,"en":"He hit the tennis ball.","zh":"他擊中了網球。","npc":"What did he hit?"},{"t":17,"id":348,"en":"Catch the baseball with your glove.","zh":"用手套接棒球。","npc":"How should you catch the baseball?"},{"t":17,"id":349,"en":"The shuttlecock is flying.","zh":"羽球飛起來了。","npc":"What is flying over the net?"},{"t":17,"id":350,"en":"Let's stretch before we play.","zh":"我們運動前伸展一下吧。","npc":"What should we do before playing?"},{"t":17,"id":351,"en":"I'm jumping over a rope.","zh":"我正在跳繩。","npc":"What are you jumping over?"},{"t":17,"id":352,"en":"We are running a race.","zh":"我們正在賽跑。","npc":"What are we doing on the track?"},{"t":17,"id":353,"en":"Please pass the ball to me.","zh":"請把球傳給我。","npc":"What would you like me to pass?"},{"t":17,"id":354,"en":"The goalkeeper stopped the ball.","zh":"守門員擋住了球。","npc":"What did the goalkeeper do?"},{"t":17,"id":355,"en":"Let's take a water break.","zh":"我們休息一下喝水吧。","npc":"What should we do when we're thirsty?"},{"t":17,"id":356,"en":"I'm rolling a bowling ball.","zh":"我正在滾保齡球。","npc":"What are you rolling?"},{"t":17,"id":357,"en":"She is balancing on one foot.","zh":"她正用一隻腳保持平衡。","npc":"How is she balancing?"},{"t":17,"id":358,"en":"The team is cheering.","zh":"隊員們正在歡呼。","npc":"What is the team doing?"},{"t":17,"id":359,"en":"We shook hands after the game.","zh":"比賽後我們握手。","npc":"What did we do when the game ended?"},{"t":18,"id":365,"en":"I'm putting on my goggles.","zh":"我正在戴蛙鏡。","npc":"What are you putting on your eyes?"},{"t":18,"id":366,"en":"Let's sit by the shallow pool.","zh":"我們坐在淺水池旁吧。","npc":"Where should we sit?"},{"t":18,"id":367,"en":"My feet are splashing the water.","zh":"我的腳正在濺起水花。","npc":"What are your feet doing?"},{"t":18,"id":368,"en":"I'm floating on my back with help.","zh":"我在別人幫助下仰漂。","npc":"How are you floating?"},{"t":18,"id":369,"en":"The swimming teacher is showing us how to kick.","zh":"游泳老師正在教我們踢水。","npc":"What is the teacher showing us?"},{"t":18,"id":370,"en":"Please walk around the pool.","zh":"請在泳池旁用走的。","npc":"How should you move around the pool?"},{"t":18,"id":371,"en":"The lifeguard is watching the swimmers.","zh":"救生員正在看著游泳的人。","npc":"What is the lifeguard doing?"},{"t":18,"id":372,"en":"I'm holding the kickboard.","zh":"我正拿著浮板。","npc":"What are you holding?"},{"t":18,"id":373,"en":"Let's get out using the steps.","zh":"我們從階梯離開泳池吧。","npc":"How should we get out of the pool?"},{"t":18,"id":374,"en":"My swim cap is on.","zh":"我戴好泳帽了。","npc":"What is on your head?"},{"t":18,"id":375,"en":"I'm drying off after swimming.","zh":"我游完泳正在擦乾身體。","npc":"What are you doing after swimming?"},{"t":18,"id":376,"en":"The pool has lane ropes.","zh":"泳池裡有水道繩。","npc":"What separates the swimming lanes?"},{"t":18,"id":377,"en":"I can blow bubbles in the water.","zh":"我可以在水裡吹泡泡。","npc":"What can you do in the water?"},{"t":18,"id":378,"en":"Let's put our bags in the locker.","zh":"我們把包包放進置物櫃吧。","npc":"Where should our bags go?"},{"t":18,"id":379,"en":"Please stay with your swimming buddy.","zh":"請和你的游泳夥伴待在一起。","npc":"Who should you stay with in the pool?"},{"t":19,"id":385,"en":"The nurse is checking my pulse.","zh":"護理師正在量我的脈搏。","npc":"What is the nurse checking?"},{"t":19,"id":386,"en":"The doctor is listening to my heartbeat.","zh":"醫生正在聽我的心跳。","npc":"What is the doctor listening to?"},{"t":19,"id":387,"en":"Open your mouth and say ah.","zh":"張開嘴巴說啊。","npc":"What does the doctor ask you to do?"},{"t":19,"id":388,"en":"I'm waiting in the examination room.","zh":"我正在診間等候。","npc":"Where are you waiting?"},{"t":19,"id":389,"en":"The doctor is looking in my ear.","zh":"醫生正在檢查我的耳朵。","npc":"What is the doctor checking?"},{"t":19,"id":390,"en":"Can you show me where it hurts?","zh":"你可以指給我看哪裡痛嗎？","npc":"What would you ask someone who is hurt?"},{"t":19,"id":391,"en":"I'm holding an ice pack on my ankle.","zh":"我正在腳踝上冰敷。","npc":"Where are you holding the ice pack?"},{"t":19,"id":392,"en":"The nurse wrapped my wrist.","zh":"護理師幫我包紮了手腕。","npc":"What did the nurse wrap?"},{"t":19,"id":393,"en":"I'm lying on the examination bed.","zh":"我躺在診療床上。","npc":"Where are you lying?"},{"t":19,"id":394,"en":"The doctor weighed me.","zh":"醫生幫我量了體重。","npc":"What did the doctor measure with the scale?"},{"t":19,"id":395,"en":"I'm having my height measured.","zh":"我正在量身高。","npc":"What is being measured?"},{"t":19,"id":396,"en":"My dad is waiting with me.","zh":"爸爸陪著我等候。","npc":"Who is waiting with you?"},{"t":19,"id":397,"en":"Let's wash our hands before leaving.","zh":"離開前我們洗手吧。","npc":"What should we do before leaving?"},{"t":19,"id":398,"en":"The nurse gave me a sticker.","zh":"護理師送我一張貼紙。","npc":"What did the nurse give you?"},{"t":19,"id":399,"en":"I feel ready to go home.","zh":"我覺得可以回家了。","npc":"Where are you ready to go?"},{"t":20,"id":405,"en":"Please ask the pharmacist.","zh":"請詢問藥師。","npc":"Who should we ask about medicine?"},{"t":20,"id":406,"en":"The pharmacist is checking the label.","zh":"藥師正在檢查標籤。","npc":"What is the pharmacist checking?"},{"t":20,"id":407,"en":"This is a bottle of medicine.","zh":"這是一瓶藥。","npc":"What is in the bottle?"},{"t":20,"id":408,"en":"Please keep medicine away from children.","zh":"請把藥放在孩子拿不到的地方。","npc":"Where should adults store medicine?"},{"t":20,"id":409,"en":"I need a small bandage for my finger.","zh":"我的手指需要一個小OK繃。","npc":"What do you need for your finger?"},{"t":20,"id":410,"en":"The first aid kit is on the shelf.","zh":"急救箱在架子上。","npc":"Where is the first aid kit?"},{"t":20,"id":411,"en":"Let's buy a box of cotton swabs.","zh":"我們買一盒棉花棒吧。","npc":"What should we buy for the bathroom?"},{"t":20,"id":412,"en":"The adult is reading the instructions.","zh":"大人正在閱讀說明。","npc":"What is the adult reading?"},{"t":20,"id":413,"en":"This bottle has a safety cap.","zh":"這瓶東西有安全瓶蓋。","npc":"What is special about the cap?"},{"t":20,"id":414,"en":"Can we get some lip balm?","zh":"我們可以買一些護唇膏嗎？","npc":"What would help dry lips?"},{"t":20,"id":415,"en":"The pharmacist handed Dad a paper bag.","zh":"藥師遞給爸爸一個紙袋。","npc":"What did the pharmacist hand to Dad?"},{"t":20,"id":416,"en":"My glasses need a cleaning cloth.","zh":"我的眼鏡需要拭鏡布。","npc":"What do you need for your glasses?"},{"t":20,"id":417,"en":"Let's choose a soft toothbrush.","zh":"我們挑一支軟毛牙刷吧。","npc":"What kind of toothbrush should we choose?"},{"t":20,"id":418,"en":"Please take the receipt.","zh":"請拿好收據。","npc":"What should we keep after paying?"},{"t":20,"id":419,"en":"Only a grown-up should give you medicine.","zh":"只有大人應該拿藥給你。","npc":"Who should give you medicine?"},{"t":21,"id":425,"en":"The firefighter is wearing a protective suit.","zh":"消防員穿著防護服。","npc":"What is the firefighter wearing?"},{"t":21,"id":426,"en":"The fire truck has a flashing light.","zh":"消防車有閃爍的警示燈。","npc":"What is flashing on the truck?"},{"t":21,"id":427,"en":"The firefighter is holding a hose.","zh":"消防員正在拿水帶。","npc":"What is the firefighter holding?"},{"t":21,"id":428,"en":"We can hear the siren.","zh":"我們聽得到警笛聲。","npc":"What can we hear?"},{"t":21,"id":429,"en":"The firefighters are practicing a rescue.","zh":"消防員正在練習救援。","npc":"What are the firefighters practicing?"},{"t":21,"id":430,"en":"The ladder is being raised.","zh":"梯子正在升起。","npc":"What is being raised on the truck?"},{"t":21,"id":431,"en":"The firefighter is checking a helmet.","zh":"消防員正在檢查頭盔。","npc":"What is the firefighter checking?"},{"t":21,"id":432,"en":"The smoke alarm is on the ceiling.","zh":"煙霧警報器在天花板上。","npc":"Where is the smoke alarm?"},{"t":21,"id":433,"en":"Let's follow the exit sign.","zh":"我們依照出口標示走吧。","npc":"What sign should we follow?"},{"t":21,"id":434,"en":"The rescue dog is searching.","zh":"搜救犬正在搜尋。","npc":"What is the rescue dog doing?"},{"t":21,"id":435,"en":"The fire station has a big garage.","zh":"消防局有大車庫。","npc":"Where are the fire trucks kept?"},{"t":21,"id":436,"en":"The firefighters are washing the truck.","zh":"消防員正在洗消防車。","npc":"What are they washing?"},{"t":21,"id":437,"en":"The firefighter is wearing breathing equipment.","zh":"消防員穿戴著呼吸裝備。","npc":"What helps firefighters breathe?"},{"t":21,"id":438,"en":"We are visiting the fire station.","zh":"我們正在參觀消防局。","npc":"Where are we visiting?"},{"t":21,"id":439,"en":"Thank you for keeping us safe.","zh":"謝謝你們保護我們的安全。","npc":"What can we say to the firefighters?"},{"t":22,"id":445,"en":"I'm writing a letter.","zh":"我正在寫信。","npc":"What are you writing?"},{"t":22,"id":446,"en":"Put the letter in the envelope.","zh":"把信放進信封裡。","npc":"Where should the letter go?"},{"t":22,"id":447,"en":"Please stick a stamp on the envelope.","zh":"請在信封上貼郵票。","npc":"What should go on the envelope?"},{"t":22,"id":448,"en":"I'm putting a letter in the mailbox.","zh":"我正在把信投入郵筒。","npc":"Where are you putting the letter?"},{"t":22,"id":449,"en":"The postal worker is sorting letters.","zh":"郵務人員正在分類信件。","npc":"What is the postal worker sorting?"},{"t":22,"id":450,"en":"This parcel is wrapped in brown paper.","zh":"這個包裹用牛皮紙包著。","npc":"How is the parcel wrapped?"},{"t":22,"id":451,"en":"Let's weigh the package.","zh":"我們來秤包裹吧。","npc":"What should we weigh?"},{"t":22,"id":452,"en":"I'm writing the address on the box.","zh":"我正在盒子上寫地址。","npc":"What are you writing on the box?"},{"t":22,"id":453,"en":"The mail carrier is riding a bicycle.","zh":"郵差正在騎自行車。","npc":"How is the mail carrier traveling?"},{"t":22,"id":454,"en":"Can I buy some stamps?","zh":"我可以買一些郵票嗎？","npc":"What would you like to buy?"},{"t":22,"id":455,"en":"The postcard shows a mountain.","zh":"明信片上有一座山。","npc":"What is on the postcard?"},{"t":22,"id":456,"en":"Let's seal the envelope.","zh":"我們把信封封起來吧。","npc":"What should we seal?"},{"t":22,"id":457,"en":"The package has arrived.","zh":"包裹送到了。","npc":"What has arrived at the door?"},{"t":22,"id":458,"en":"I'm signing for a parcel with Dad.","zh":"我和爸爸一起簽收包裹。","npc":"What are you receiving?"},{"t":22,"id":459,"en":"The mailbox is full of letters.","zh":"信箱裡裝滿了信。","npc":"What is inside the mailbox?"},{"t":23,"id":465,"en":"Let's choose a movie.","zh":"我們選一部電影吧。","npc":"What should we choose at the theater?"},{"t":23,"id":466,"en":"The ticket has our seat number.","zh":"票上有我們的座位號碼。","npc":"What information is on the ticket?"},{"t":23,"id":467,"en":"I'm carrying a big tub of popcorn.","zh":"我正拿著一大桶爆米花。","npc":"What are you carrying?"},{"t":23,"id":468,"en":"The screen is very wide.","zh":"銀幕非常寬。","npc":"How wide is the screen?"},{"t":23,"id":469,"en":"The lights are getting dim.","zh":"燈光正在變暗。","npc":"What is happening to the lights?"},{"t":23,"id":470,"en":"Let's find our row.","zh":"我們找自己的座位排吧。","npc":"What should we find before sitting?"},{"t":23,"id":471,"en":"Please silence your phone.","zh":"請把手機調成靜音。","npc":"What should adults do with their phones?"},{"t":23,"id":472,"en":"I put on my 3D glasses.","zh":"我戴上3D眼鏡了。","npc":"What did you put on to watch the 3D movie?"},{"t":23,"id":473,"en":"The movie is starting.","zh":"電影要開始了。","npc":"What is beginning?"},{"t":23,"id":474,"en":"That scene made me laugh.","zh":"那個場景讓我笑了。","npc":"How did the funny scene make you feel?"},{"t":23,"id":475,"en":"The audience is clapping.","zh":"觀眾正在鼓掌。","npc":"What is the audience doing?"},{"t":23,"id":476,"en":"I'm sharing popcorn with Mom.","zh":"我正在和媽媽分享爆米花。","npc":"Who are you sharing popcorn with?"},{"t":23,"id":477,"en":"The movie has finished.","zh":"電影結束了。","npc":"Is the movie still playing?"},{"t":23,"id":478,"en":"Let's put our trash in the bin.","zh":"我們把垃圾丟進垃圾桶吧。","npc":"Where should our trash go?"},{"t":23,"id":479,"en":"I want to see another movie someday.","zh":"我改天還想看另一部電影。","npc":"What would you like to do another day?"},{"t":24,"id":485,"en":"I'm digging a hole in the sand.","zh":"我正在沙灘挖洞。","npc":"What are you doing in the sand?"},{"t":24,"id":486,"en":"The waves are washing over my feet.","zh":"海浪沖過我的腳。","npc":"What is washing over your feet?"},{"t":24,"id":487,"en":"Let's collect the pretty shells.","zh":"我們撿漂亮的貝殼吧。","npc":"What shall we collect?"},{"t":24,"id":488,"en":"I'm wearing a sun hat.","zh":"我戴著遮陽帽。","npc":"What are you wearing in the sun?"},{"t":24,"id":489,"en":"A seagull is flying above us.","zh":"海鷗在我們上方飛翔。","npc":"What bird is flying above us?"},{"t":24,"id":490,"en":"The beach umbrella gives us shade.","zh":"海灘傘幫我們遮陽。","npc":"What gives us shade?"},{"t":24,"id":491,"en":"The sand feels warm.","zh":"沙子摸起來暖暖的。","npc":"How does the sand feel?"},{"t":24,"id":492,"en":"I'm drawing a star in the sand.","zh":"我正在沙上畫星星。","npc":"What shape are you drawing?"},{"t":24,"id":493,"en":"Let's fill the bucket with sand.","zh":"我們把桶子裝滿沙吧。","npc":"What should we put in the bucket?"},{"t":24,"id":494,"en":"The lifeguard's chair is tall.","zh":"救生員的椅子很高。","npc":"How tall is the lifeguard's chair?"},{"t":24,"id":495,"en":"We are having a picnic on the beach.","zh":"我們在沙灘上野餐。","npc":"What are we doing at the beach?"},{"t":24,"id":496,"en":"A sailboat is on the sea.","zh":"海面上有一艘帆船。","npc":"What can you see on the sea?"},{"t":24,"id":497,"en":"I'm holding a beach towel.","zh":"我拿著海灘巾。","npc":"What are you holding?"},{"t":24,"id":498,"en":"Let's stay near our grown-up.","zh":"我們待在大人身邊吧。","npc":"Who should we stay near at the beach?"},{"t":24,"id":499,"en":"The sun is setting over the ocean.","zh":"太陽正在海面上落下。","npc":"What is happening over the ocean?"},{"t":25,"id":505,"en":"We're checking in at the front desk.","zh":"我們正在櫃檯辦理入住。","npc":"What are we doing at the hotel desk?"},{"t":25,"id":506,"en":"The elevator is going up.","zh":"電梯正在往上。","npc":"Which way is the elevator going?"},{"t":25,"id":507,"en":"I'm rolling my suitcase down the hall.","zh":"我正拉著行李箱走過走廊。","npc":"Where are you rolling your suitcase?"},{"t":25,"id":508,"en":"This is our room number.","zh":"這是我們的房號。","npc":"What number is on the room door?"},{"t":25,"id":509,"en":"Please slide the key card.","zh":"請刷房卡。","npc":"What should you use to open the room?"},{"t":25,"id":510,"en":"The room has two beds.","zh":"房間裡有兩張床。","npc":"How many beds are in the room?"},{"t":25,"id":511,"en":"Let's unpack our clothes.","zh":"我們把衣服從行李箱拿出來吧。","npc":"What should we unpack?"},{"t":25,"id":512,"en":"I'm looking out of the hotel window.","zh":"我正在往旅館窗外看。","npc":"Where are you looking?"},{"t":25,"id":513,"en":"The shower has warm water.","zh":"淋浴有溫水。","npc":"How is the water in the shower?"},{"t":25,"id":514,"en":"Can we have breakfast downstairs?","zh":"我們可以到樓下吃早餐嗎？","npc":"Where would you like to have breakfast?"},{"t":25,"id":515,"en":"The hotel staff is bringing a blanket.","zh":"旅館人員正在送毯子。","npc":"What is the hotel staff bringing?"},{"t":25,"id":516,"en":"Please close the curtains.","zh":"請把窗簾拉上。","npc":"What should we close before sleeping?"},{"t":25,"id":517,"en":"I'm putting my shoes by the door.","zh":"我正在把鞋放在門旁。","npc":"Where are you putting your shoes?"},{"t":25,"id":518,"en":"Let's check under the bed before leaving.","zh":"離開前看看床底下吧。","npc":"Where should we check for forgotten belongings?"},{"t":25,"id":519,"en":"We're checking out of the hotel.","zh":"我們正在辦理退房。","npc":"What are we doing before leaving the hotel?"},{"t":26,"id":525,"en":"We're checking in for our flight.","zh":"我們正在辦理登機報到。","npc":"What are we doing at the airline counter?"},{"t":26,"id":526,"en":"The suitcase is on the baggage belt.","zh":"行李箱在行李輸送帶上。","npc":"Where is the suitcase?"},{"t":26,"id":527,"en":"Let's look at the departure board.","zh":"我們看看出發航班看板吧。","npc":"What shows the flight information?"},{"t":26,"id":528,"en":"The airplane is parked at the gate.","zh":"飛機停在登機門旁。","npc":"Where is the airplane parked?"},{"t":26,"id":529,"en":"We're walking through the terminal.","zh":"我們正在航廈裡走路。","npc":"Where are we walking?"},{"t":26,"id":530,"en":"I'm waiting at the boarding gate.","zh":"我正在登機門等候。","npc":"Where are you waiting for the flight?"},{"t":26,"id":531,"en":"The pilot is in the cockpit.","zh":"飛行員在駕駛艙裡。","npc":"Where is the pilot?"},{"t":26,"id":532,"en":"The flight attendant is welcoming us.","zh":"空服員正在歡迎我們。","npc":"Who is welcoming the passengers?"},{"t":26,"id":533,"en":"Please put your bag under the seat.","zh":"請把包包放在座位下。","npc":"Where should your small bag go?"},{"t":26,"id":534,"en":"I'm looking out of the airplane window.","zh":"我正望著飛機窗外。","npc":"Where are you looking?"},{"t":26,"id":535,"en":"The airplane is taking off.","zh":"飛機正在起飛。","npc":"What is the airplane doing?"},{"t":26,"id":536,"en":"We can see clouds below us.","zh":"我們可以看到下方的雲。","npc":"What can you see below the airplane?"},{"t":26,"id":537,"en":"The airplane has landed.","zh":"飛機降落了。","npc":"Has the airplane reached the ground?"},{"t":26,"id":538,"en":"Let's wait for our luggage.","zh":"我們等行李吧。","npc":"What should we wait for at baggage claim?"},{"t":26,"id":539,"en":"I'm hugging my family at arrivals.","zh":"我正在入境大廳擁抱家人。","npc":"Who are you hugging at arrivals?"},{"t":27,"id":545,"en":"I'm blowing out the candles.","zh":"我正在吹蠟燭。","npc":"What are you blowing out?"},{"t":27,"id":546,"en":"Let's sing Happy Birthday.","zh":"我們唱生日快樂歌吧。","npc":"What shall we sing?"},{"t":27,"id":547,"en":"The cake has five candles.","zh":"蛋糕上有五根蠟燭。","npc":"How many candles are on the cake?"},{"t":27,"id":548,"en":"I'm opening a present.","zh":"我正在拆禮物。","npc":"What are you opening?"},{"t":27,"id":549,"en":"The balloon is floating up.","zh":"氣球正在往上飄。","npc":"What is the balloon doing?"},{"t":27,"id":550,"en":"Please put a party hat on.","zh":"請戴上派對帽。","npc":"What should you wear on your head?"},{"t":27,"id":551,"en":"Let's hang up the bunting.","zh":"我們把三角旗掛起來吧。","npc":"What should we hang for the party?"},{"t":27,"id":552,"en":"We're playing musical chairs.","zh":"我們正在玩大風吹。","npc":"What party game are we playing?"},{"t":27,"id":553,"en":"I made a birthday card.","zh":"我做了一張生日卡片。","npc":"What did you make?"},{"t":27,"id":554,"en":"Let's take a group photo.","zh":"我們來拍合照吧。","npc":"What should we take with all our friends?"},{"t":27,"id":555,"en":"The gift has a big ribbon.","zh":"禮物上有一個大蝴蝶結。","npc":"What is on top of the gift?"},{"t":27,"id":556,"en":"I'm sharing a slice of cake.","zh":"我正在分享一片蛋糕。","npc":"What are you sharing?"},{"t":27,"id":557,"en":"Thank you for the lovely present.","zh":"謝謝你送我這麼棒的禮物。","npc":"What do you say after opening a present?"},{"t":27,"id":558,"en":"Everyone is wearing a smile.","zh":"大家都露出笑容。","npc":"How does everyone look?"},{"t":27,"id":559,"en":"Let's put the decorations away.","zh":"我們把裝飾品收起來吧。","npc":"What should we put away after the party?"},{"t":28,"id":565,"en":"The Ferris wheel is turning slowly.","zh":"摩天輪正在慢慢轉動。","npc":"How is the Ferris wheel moving?"},{"t":28,"id":566,"en":"I'm riding a carousel horse.","zh":"我正在騎旋轉木馬。","npc":"What are you riding?"},{"t":28,"id":567,"en":"The roller coaster is going downhill.","zh":"雲霄飛車正在往下衝。","npc":"Which way is the roller coaster going?"},{"t":28,"id":568,"en":"Let's ride the little train together.","zh":"我們一起搭小火車吧。","npc":"What ride should we take together?"},{"t":28,"id":569,"en":"The bumper cars are moving around.","zh":"碰碰車正在四處移動。","npc":"What are the bumper cars doing?"},{"t":28,"id":570,"en":"Can I have a balloon from the stand?","zh":"我可以買攤位上的一顆氣球嗎？","npc":"What would you like from the stand?"},{"t":28,"id":571,"en":"Let's play the ring toss game.","zh":"我們來玩套圈圈吧。","npc":"What game should we play?"},{"t":28,"id":572,"en":"I'm holding my ride ticket.","zh":"我拿著遊樂設施的票。","npc":"What are you holding?"},{"t":28,"id":573,"en":"The clown is juggling balls.","zh":"小丑正在拋接球。","npc":"What is the clown doing?"},{"t":28,"id":574,"en":"The line for the ride is long.","zh":"遊樂設施的隊伍很長。","npc":"How long is the line?"},{"t":28,"id":575,"en":"I'm watching the puppet show.","zh":"我正在看布偶表演。","npc":"What are you watching?"},{"t":28,"id":576,"en":"Let's choose a prize.","zh":"我們選一個獎品吧。","npc":"What should we choose after winning?"},{"t":28,"id":577,"en":"The water ride is splashing.","zh":"水上遊樂設施濺起水花。","npc":"What is the water ride doing?"},{"t":28,"id":578,"en":"Please stay inside the safety gate.","zh":"請待在安全門內。","npc":"Where should you stay while waiting?"},{"t":28,"id":579,"en":"The park lights are shining at night.","zh":"遊樂園的燈在夜晚閃亮。","npc":"What is shining at night?"},{"t":29,"id":585,"en":"The rocket is launching into space.","zh":"火箭正在發射升空。","npc":"What is the rocket doing?"},{"t":29,"id":586,"en":"The astronaut is wearing a spacesuit.","zh":"太空人穿著太空衣。","npc":"What is the astronaut wearing?"},{"t":29,"id":587,"en":"Earth looks blue from space.","zh":"從太空看地球是藍色的。","npc":"What color does Earth look from space?"},{"t":29,"id":588,"en":"The Moon has many craters.","zh":"月球上有很多隕石坑。","npc":"What can you see on the Moon?"},{"t":29,"id":589,"en":"Saturn has beautiful rings.","zh":"土星有美麗的環。","npc":"What is around Saturn?"},{"t":29,"id":590,"en":"Mars is a reddish planet.","zh":"火星是紅褐色的行星。","npc":"What color is Mars?"},{"t":29,"id":591,"en":"I'm looking through a telescope.","zh":"我正在透過望遠鏡觀察。","npc":"What are you using to look at the sky?"},{"t":29,"id":592,"en":"The satellite is orbiting Earth.","zh":"人造衛星正在繞地球運行。","npc":"What is orbiting Earth?"},{"t":29,"id":593,"en":"The astronaut is floating in the spacecraft.","zh":"太空人在太空船裡漂浮。","npc":"What is the astronaut doing?"},{"t":29,"id":594,"en":"The rover is exploring Mars.","zh":"探測車正在探索火星。","npc":"What is exploring Mars?"},{"t":29,"id":595,"en":"A comet has a glowing tail.","zh":"彗星有發光的尾巴。","npc":"What trails behind a comet?"},{"t":29,"id":596,"en":"The stars are shining at night.","zh":"星星在夜晚閃耀。","npc":"What is shining in the night sky?"},{"t":29,"id":597,"en":"The Sun is a bright star.","zh":"太陽是一顆明亮的恆星。","npc":"What is the Sun?"},{"t":29,"id":598,"en":"The space probe is traveling far away.","zh":"太空探測器正在遠行。","npc":"What is traveling far into space?"},{"t":29,"id":599,"en":"Let's explore the solar system.","zh":"我們來探索太陽系吧。","npc":"What would you like to explore?"}];
 for(const r of refreshedQuestions){const q=lessons[r.t].questions[r.id%20];Object.assign(q,{en:r.en,zh:r.zh,npc:r.npc,visual:lessons[r.t].icon,refreshed:true});}
+
+// V3.7: 45 additional scene variants; existing question IDs and 20 practice slots per mode stay unchanged.
+const sceneExpansion={
+ "0": [
+  [
+   "I'll ring the doorbell.",
+   "我來按門鈴。",
+   "🔔",
+   "What will you do at the front door?",
+   "life-photo-03.webp",
+   0,
+   5,
+   4
+  ],
+  [
+   "The remote is on the table.",
+   "遙控器在桌上。",
+   "📺",
+   "Where is the remote control?",
+   "life-photo-03.webp",
+   1,
+   5,
+   4
+  ],
+  [
+   "I'll turn on the light.",
+   "我來開燈。",
+   "💡",
+   "What will you do at the light switch?",
+   "life-photo-03.webp",
+   2,
+   5,
+   4
+  ],
+  [
+   "Here is a clean pillowcase.",
+   "這裡有一個乾淨的枕頭套。",
+   "🛏️",
+   "What clean cover do you have for the pillow?",
+   "life-photo-03.webp",
+   4,
+   5,
+   4
+  ],
+  [
+   "My dirty clothes go in the basket.",
+   "我的髒衣服要放進籃子裡。",
+   "🧺",
+   "Where do your dirty clothes go?",
+   "life-photo-03.webp",
+   5,
+   5,
+   4
+  ],
+  [
+   "The clothes are in the washing machine.",
+   "衣服在洗衣機裡。",
+   "🧺",
+   "Where are the clothes being washed?",
+   "life-photo-03.webp",
+   6,
+   5,
+   4
+  ],
+  [
+   "I can fold my sweater.",
+   "我可以自己摺毛衣。",
+   "🧶",
+   "What can you fold by yourself?",
+   "life-photo-03.webp",
+   7,
+   5,
+   4
+  ],
+  [
+   "I'll hang up my shirt.",
+   "我來把襯衫掛起來。",
+   "👔",
+   "What will you put on the hanger?",
+   "life-photo-03.webp",
+   8,
+   5,
+   4
+  ],
+  [
+   "Here's the dustpan.",
+   "畚箕在這裡。",
+   "🧹",
+   "Where is the dustpan I asked for?",
+   "life-photo-03.webp",
+   9,
+   5,
+   4
+  ],
+  [
+   "The water is all over the table.",
+   "桌上到處都是水。",
+   "💦",
+   "Where did the spilled water go?",
+   "life-photo-03.webp",
+   10,
+   5,
+   4
+  ],
+  [
+   "I can wipe the table clean.",
+   "我可以把桌子擦乾淨。",
+   "🧽",
+   "What can you do with the cleaning cloth?",
+   "life-photo-03.webp",
+   11,
+   5,
+   4
+  ],
+  [
+   "I'll take the trash outside.",
+   "我來把垃圾拿到外面。",
+   "🗑️",
+   "What will you take outside?",
+   "life-photo-03.webp",
+   12,
+   5,
+   4
+  ],
+  [
+   "Let's recycle this bottle.",
+   "我們把這個瓶子回收吧。",
+   "♻️",
+   "What should we do with this empty plastic bottle?",
+   "life-photo-03.webp",
+   13,
+   5,
+   4
+  ],
+  [
+   "I can sweep the floor.",
+   "我可以掃地。",
+   "🧹",
+   "What can you clean with a broom?",
+   "life-photo-03.webp",
+   15,
+   5,
+   4
+  ],
+  [
+   "I only found one sock.",
+   "我只找到一隻襪子。",
+   "🧦",
+   "How many socks did you find?",
+   "life-photo-03.webp",
+   18,
+   5,
+   4
+  ]
+ ],
+ "4": [
+  [
+   "This is my name tag.",
+   "這是我的姓名牌。",
+   "🏷️",
+   "What are you wearing so people can see your name?",
+   "life-photo-02.webp",
+   0,
+   5,
+   4
+  ],
+  [
+   "We're waiting in line.",
+   "我們正在排隊。",
+   "🚶",
+   "What is the class doing before entering?",
+   "life-photo-02.webp",
+   1,
+   5,
+   4
+  ],
+  [
+   "We're taking a nap.",
+   "我們正在午睡。",
+   "😴",
+   "What are the children doing on their sleeping mats?",
+   "life-photo-02.webp",
+   2,
+   5,
+   4
+  ],
+  [
+   "My books go in my backpack.",
+   "我的書要放進書包。",
+   "🎒",
+   "Where do your school books go before leaving?",
+   "life-photo-02.webp",
+   4,
+   5,
+   4
+  ],
+  [
+   "My shoes go on the shelf.",
+   "我的鞋子要放在架子上。",
+   "👟",
+   "Where do your shoes belong at school?",
+   "life-photo-02.webp",
+   6,
+   5,
+   4
+  ],
+  [
+   "I need a glue stick.",
+   "我需要一支口紅膠。",
+   "🖍️",
+   "What do you need to stick two pieces of paper together?",
+   "life-photo-02.webp",
+   7,
+   5,
+   4
+  ],
+  [
+   "Here are the scissors.",
+   "剪刀在這裡。",
+   "✂️",
+   "What are you passing to your classmate for cutting paper?",
+   "life-photo-02.webp",
+   8,
+   5,
+   4
+  ],
+  [
+   "I broke my pencil.",
+   "我把鉛筆弄斷了。",
+   "✏️",
+   "What happened to your pencil?",
+   "life-photo-02.webp",
+   9,
+   5,
+   4
+  ],
+  [
+   "We're sitting in a circle.",
+   "我們正圍成一圈坐著。",
+   "⭕",
+   "How are the children sitting on the carpet?",
+   "life-photo-02.webp",
+   10,
+   5,
+   4
+  ],
+  [
+   "We are singing a song.",
+   "我們正在唱一首歌。",
+   "🎵",
+   "What are the children doing together with their voices?",
+   "life-photo-02.webp",
+   11,
+   5,
+   4
+  ],
+  [
+   "The book goes back on the shelf.",
+   "這本書要放回書架上。",
+   "📚",
+   "Where does this book belong after reading?",
+   "life-photo-02.webp",
+   12,
+   5,
+   4
+  ],
+  [
+   "Here is some more paper.",
+   "這裡還有一些紙。",
+   "📄",
+   "What are you handing to someone who wants to draw?",
+   "life-photo-02.webp",
+   13,
+   5,
+   4
+  ],
+  [
+   "Let's listen to the teacher.",
+   "我們來聽老師說話吧。",
+   "👩‍🏫",
+   "Who should we listen to during class?",
+   "life-photo-02.webp",
+   16,
+   5,
+   4
+  ],
+  [
+   "Our block tower is getting taller.",
+   "我們的積木塔越來越高了。",
+   "🧱",
+   "What is getting taller as you add more blocks?",
+   "life-photo-02.webp",
+   17,
+   5,
+   4
+  ],
+  [
+   "Mom and Dad are here!",
+   "爸爸媽媽來了！",
+   "👨‍👩‍👧",
+   "Who is waiting at the school gate to take you home?",
+   "life-photo-02.webp",
+   19,
+   5,
+   4
+  ]
+ ],
+ "5": [
+  [
+   "I can hear a bird singing.",
+   "我聽見小鳥在唱歌。",
+   "🐦",
+   "What can you hear singing in the tree?",
+   "town-refresh-07.webp",
+   13,
+   5,
+   5
+  ],
+  [
+   "Look at that happy puppy!",
+   "快看那隻開心的小狗！",
+   "🐶",
+   "Which animal is wagging its tail on the grass?",
+   "town-refresh-07.webp",
+   0,
+   5,
+   5
+  ],
+  [
+   "My helmet is on.",
+   "我的安全帽戴好了。",
+   "⛑️",
+   "What are you wearing to protect your head?",
+   "town-refresh-08.webp",
+   20,
+   5,
+   5
+  ],
+  [
+   "I can ride my bike.",
+   "我會騎腳踏車。",
+   "🚲",
+   "What can you ride along the park path?",
+   "town-refresh-08.webp",
+   24,
+   5,
+   5
+  ],
+  [
+   "Ring the bike bell, please.",
+   "請按腳踏車的鈴鐺。",
+   "🔔",
+   "What should you ring to alert someone nearby?",
+   "town-refresh-09.webp",
+   0,
+   5,
+   5
+  ],
+  [
+   "Let's park our bikes here.",
+   "我們把腳踏車停在這裡吧。",
+   "🚲",
+   "Where should we leave our bikes at the bike rack?",
+   "town-refresh-09.webp",
+   7,
+   5,
+   5
+  ],
+  [
+   "Let's kick the soccer ball.",
+   "我們來踢足球吧。",
+   "⚽",
+   "What ball should we kick with our feet?",
+   "town-refresh-09.webp",
+   10,
+   5,
+   5
+  ],
+  [
+   "Can you shoot the basketball?",
+   "你會投籃嗎？",
+   "🏀",
+   "What can you try to throw through the hoop?",
+   "town-refresh-09.webp",
+   11,
+   5,
+   5
+  ],
+  [
+   "I'm playing tennis.",
+   "我正在打網球。",
+   "🎾",
+   "Which game uses a racket and a yellow ball?",
+   "town-refresh-09.webp",
+   12,
+   5,
+   5
+  ],
+  [
+   "Let's play badminton.",
+   "我們來打羽毛球吧。",
+   "🏸",
+   "Which game uses a feathered shuttlecock?",
+   "town-refresh-09.webp",
+   14,
+   5,
+   5
+  ],
+  [
+   "I can jump rope.",
+   "我會跳繩。",
+   "🪢",
+   "What exercise uses a rope that goes over your head?",
+   "town-refresh-09.webp",
+   16,
+   5,
+   5
+  ],
+  [
+   "Let's race to the finish line.",
+   "我們比賽跑到終點吧。",
+   "🏃",
+   "What should we do on the running track?",
+   "town-refresh-09.webp",
+   17,
+   5,
+   5
+  ],
+  [
+   "I can stand on one foot.",
+   "我可以單腳站立。",
+   "🦶",
+   "How can you balance with one leg raised?",
+   "town-refresh-09.webp",
+   22,
+   5,
+   5
+  ],
+  [
+   "I'll fill my water bottle.",
+   "我來把水壺裝滿。",
+   "💧",
+   "What will you fill at the drinking fountain?",
+   "life-photo-08.webp",
+   5,
+   5,
+   4
+  ],
+  [
+   "I'll pick up this piece of paper.",
+   "我來撿起這張紙。",
+   "📄",
+   "What will you pick up to keep the path clean?",
+   "life-photo-08.webp",
+   11,
+   5,
+   4
+  ]
+ ]
+};
+let expansionId=800;
+for(const [topic,rows] of Object.entries(sceneExpansion)){
+ const t=Number(topic);
+ for(const [en,zh,visual,npc,file,tile,cols,rowsCount] of rows){
+  lessons[t].questions.push({id:expansionId++,topic:t,en,zh,visual,npc,expanded:true,art:[file,tile%cols,Math.floor(tile/cols),cols,rowsCount]});
+ }
+}
